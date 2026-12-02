@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Manoj S, B.Tech Information Technology student.">
+  <title>Manoj S | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="orb orb-one"></div><div class="orb orb-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Manoj S home">M<span>.</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><span class="sr-only">Open menu</span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">☼</span></button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">B.Tech IT student · Open to internships & placements</p>
+        <h1>Building thoughtful <span>AI-led</span> experiences.</h1>
+        <p class="hero-description">Hi, I’m Manoj S — an Information Technology student exploring practical AI, backend development, and intelligent systems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore projects <span>→</span></a>
+          <!-- Replace # with the path to your resume PDF, e.g. assets/manoj-resume.pdf -->
+          <a class="button secondary" href="#" aria-label="Resume placeholder">Resume <span>↗</span></a>
+        </div>
+        <div class="quick-links" aria-label="Profile links">
+          <a href="https://github.com/manoj-s2006" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/manoj-s-5681303b9/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://leetcode.com/u/manoj20-/" target="_blank" rel="noreferrer">LeetCode ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="photo-frame">
+          <!-- Add your photo at images/manoj.jpg. The fallback initials appear if it is missing. -->
+          <img src="images/manoj.jpg.png" alt="Portrait of Manoj S" onerror="this.style.display='none'; this.nextElementSibling.hidden=false;">
+          <div class="photo-fallback" hidden aria-hidden="true">MS</div>
+        </div>
+        <div class="floating-card availability"><span class="status-dot"></span> Available for opportunities</div>
+        <div class="floating-card focus">Focused on <strong>AI + systems</strong></div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / About</p><h2>Curious by nature.<br>Intentional by practice.</h2></div>
+      <div class="about-grid">
+        <p class="lead reveal">I’m a B.Tech Information Technology student at <strong>Nandha College of Technology</strong>. I enjoy turning emerging technology ideas into clear, useful prototypes and learning through collaborative problem-solving.</p>
+        <div class="glass-card fact-list reveal"><div><span>Education</span><strong>B.Tech Information Technology</strong></div><div><span>Current CGPA</span><strong>8.66 <small>(previously reported — edit if needed)</small></strong></div><div><span>Seeking</span><strong>Internships & placement opportunities</strong></div></div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">02 / Toolkit</p><h2>Skills in progress,<br>built through practice.</h2></div>
+      <div class="skill-grid">
+        <article class="glass-card skill-card reveal"><h3>Development</h3><p>Java <em>Intermediate</em>, HTML, CSS, JavaScript, SQL, Git & GitHub</p></article>
+        <article class="glass-card skill-card reveal"><h3>AI & GenAI</h3><p>LLMs, prompt engineering, RAG, embeddings, vector databases, LangChain, agents, Hugging Face</p></article>
+        <article class="glass-card skill-card reveal"><h3>Computer Vision</h3><p>OpenCV, Tesseract</p></article>
+        <article class="glass-card skill-card verify reveal"><h3>Exploring <small>verify / edit</small></h3><p>Spring Boot <em>Beginner</em>, Flask, FastAPI, ESP32</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">03 / Selected work</p><h2>Ideas made tangible.</h2><p>Project links and implementation details can be added as each project is published.</p></div>
+      <div class="project-grid">
+        <article class="project-card featured reveal"><div class="card-top"><span class="tag complete">Completed / editable</span><span>01</span></div><h3>Truth Guard AI</h3><p>English and Tamil misinformation credibility analysis concept.</p><div class="chips"><span>AI</span><span>Language</span><span>Verification</span></div></article>
+        <article class="project-card featured reveal"><div class="card-top"><span class="tag prototype">Prototype / editable</span><span>02</span></div><h3>Autonomous Multi-Agent Diagnosis Assistant</h3><p>Radiology, Pathology, and Patient-History agents with a Debate Engine; uses a pretrained model, not a self-trained LLM.</p><div class="chips"><span>Agents</span><span>Healthcare AI</span></div></article>
+        <article class="project-card reveal"><div class="card-top"><span class="tag ongoing">Workflow / editable</span><span>03</span></div><h3>RAG Document Q&A</h3><p>A retrieval-augmented document question-answering workflow.</p><div class="chips"><span>RAG</span><span>Embeddings</span></div></article>
+        <article class="project-card reveal"><div class="card-top"><span class="tag prototype">Prototype / editable</span><span>04</span></div><h3>AI Diet Planner</h3><p>AI-assisted diet planning concept. Add features and technology details here.</p><div class="chips"><span>AI</span><span>Health</span></div></article>
+        <article class="project-card reveal"><div class="card-top"><span class="tag prototype">Prototype / editable</span><span>05</span></div><h3>ESP32 AI Assistant</h3><p>ESP32-based AI assistant prototype. Add confirmed hardware and software details.</p><div class="chips"><span>ESP32</span><span>IoT</span></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-heading reveal"><p class="eyebrow">04 / Experience</p><h2>Learning in real settings.</h2></div>
+      <div class="timeline">
+        <article class="glass-card timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-label">Summer internship · completed</p><h3>Gateway Software Solution, Erode</h3><p>Internship project completed. <strong>Replace with your exact title, dates, responsibilities, and project outcome.</strong></p></article>
+        <article class="glass-card timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-label">Workshop · Techvolt Pvt. Ltd., Coimbatore</p><h3>UI/UX Design Workshop</h3><p>Participated in a UI/UX design workshop. Add the date and key learning outcomes if you would like to expand this entry.</p></article>
+        <article class="glass-card timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-label">Workshop · Web3Chennai</p><h3>Building Onchain Apps with Arbitrum (Ethereum)</h3><p>Participated in a workshop on building onchain applications with Arbitrum and Ethereum.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading reveal"><p class="eyebrow">05 / Education & leadership</p><h2>Growing with community.</h2></div>
+      <div class="education-card">
+        <article class="glass-card reveal"><p class="card-label">Education</p><h3>Nandha College of Technology</h3><p>B.Tech Information Technology</p><p class="muted">CGPA: 8.66 (last shared — editable)</p></article>
+      </div>
+      <div class="achievement-list">
+        <article class="achievement reveal"><span>✦</span><div><h3>NexusAgentX 2026 — First Prize</h3><p>With Rohith L and Manikandan A · ₹5,000 prize</p></div></article>
+        <article class="achievement reveal"><span>✦</span><div><h3>HackMatrix</h3><p>Overall coordinator and first-round student evaluator for a 24-hour CSE / IT / AIDS hackathon.</p></div></article>
+        <article class="achievement reveal"><span>✦</span><div><h3>Google Developer Groups on Campus</h3><p>Completed 20 skill badges and received Google merchandise, including a GDG bag, laptop stickers, and T-shirt.</p></div></article>
+        <article class="achievement reveal"><span>✦</span><div><h3>GDG on Campus Intra-College Hackathon</h3><p>Participated in the intra-college hackathon.</p></div></article>
+        <article class="achievement reveal"><span>✦</span><div><h3>Intra-Department Paper Presentation — Second Prize</h3><p>Presented “Deepfake Synthetic AI” and secured second prize.</p></div></article>
+        <article class="achievement reveal"><span>✦</span><div><h3>SIMATS Competition</h3><p>Participated. Add event details if you would like to showcase them.</p></div></article>
+      </div>
+      <div class="certificate-heading reveal"><p class="eyebrow">Certification & event photos</p><p>Add your own photos at the paths shown below. Image placeholders will automatically display until they are added.</p></div>
+      <div class="certificate-gallery">
+        <figure class="certificate-photo reveal" data-label="Add GDG badge or merchandise photo"><img src="images/certifications/gdg-skill-badges.jpg.png" alt="Google Developer Groups on Campus skill badges or merchandise" onerror="this.parentElement.classList.add('image-missing')"><figcaption>GDG on Campus · Merchandise</figcaption></figure>
+        <figure class="certificate-photo reveal" data-label="Add GDG hackathon photo"><img src="images/certifications/SIMATAS Hackathon.jpg" alt="SIMATS hackathon" onerror="this.parentElement.classList.add('image-missing')"><figcaption>SIMATS · Hackathon</figcaption></figure>
+        <figure class="certificate-photo reveal" data-label="Add paper presentation photo or certificate"><img src="images/certifications/deepfake-presentation.jpg" alt="Second prize certificate or paper presentation for Deepfake Synthetic AI" onerror="this.parentElement.classList.add('image-missing')"><figcaption>Paper presentation · Second prize</figcaption></figure>
+        <figure class="certificate-photo reveal" data-label="Add workshop photo or certificate"><img src="images/certifications/Vellore Classroom Laptop Session.png" alt="Workshop participation photo or certificate" onerror="this.parentElement.classList.add('image-missing')"><figcaption>VIT Hackathon</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="contact-section container" id="contact">
+      <div class="contact-card reveal"><p class="eyebrow">06 / Contact</p><h2>Let’s build something<br><span>meaningful.</span></h2><p>For internships, placements, projects, or collaborations, add your preferred email address below.</p><a class="email-placeholder" href="#">manoj20it06@gmail.com <span>↗</span></a><p class="contact-note">Replace this placeholder with your real email in <code>index.html</code>.</p></div>
+    </section>
+  </main>
+  <footer class="footer container"><span>© <span id="year"></span> Manoj S</span><span>Designed & built with curiosity.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
